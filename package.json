@@ -1,0 +1,14 @@
+{
+    "name": "workhub-web-app",
+    "version": "1.0.0",
+    "description": "Вебзастосунок бронювання коворкінгів WorkHub (ЛР №5)",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js"
+    },
+    "dependencies": {
+        "dotenv": "^16.4.5",
+        "express": "^4.21.1",
+        "sqlite3": "^5.1.7"
+    }
+}
